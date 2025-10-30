@@ -1,0 +1,72 @@
+{
+  "welcome": "Arkain Games",
+  "spin": "Spin & Win!",
+  "enterPhone": "Enter your phone number",
+  "sendOtp": "Send OTP",
+  "yourWallet": "Your Wallet",
+  "totalPoints": "Total Points",
+  "pointsEarned": "Points Earned",
+  "pointsSpent": "Points Spent",
+
+  "availableGames": "Available Games",
+  "scratchcard": "Scratchcard",
+  "scratchDesc": "Scratch and reveal your reward!",
+  "spinWheel": "Spin the Wheel",
+  "spinDesc": "Spin and win amazing rewards!",
+
+  "playNow": "Play Now",
+  "viewHistory": "View Rewards History",
+
+  "rewardsHistory": "Rewards History",
+  "earnedRewards": "Earned Rewards",
+  "spentRewards": "Spent Rewards",
+  "noEarnedRewards": "No earned rewards yet. Play a game to earn!",
+  "noSpentRewards": "No spent rewards yet.",
+  "summary": "Summary",
+  "totalEarned": "Total Earned",
+  "totalSpent": "Total Spent",
+  "totalTransactions": "Total Transactions",
+  "backToDashboard": "Back to Dashboard",
+  "header": {
+    "scratchcard": "🎫 Scratchcard",
+    "spinwheel": "🎡 Spin the Wheel",
+    "backToDashboard": "Back to Dashboard"
+  },
+  "scratchcards": {
+    "title": "Scratchcard",
+    "scratchMe": "SCRATCH ME!",
+    "progress": "Scratch progress: {{progress}}%",
+    "howToPlayTitle": "How to Play:",
+    "howToPlayText": "Use your mouse to scratch the card and reveal your reward!"
+  },
+  "spinwheel": {
+    "title": "Spin the Wheel",
+    "spinButton": "SPIN THE WHEEL",
+    "howToPlayTitle": "How to Play:",
+    "howToPlayText": "Click the 'SPIN THE WHEEL' button to spin and win points!"
+  },
+  "rewards": {
+    "title": "Rewards History",
+    "earnedTitle": "✓ Earned Rewards",
+    "earnedEmpty": "No earned rewards yet. Play a game to earn!",
+    "spentTitle": "✗ Spent Rewards",
+    "spentEmpty": "No spent rewards yet.",
+    "summaryTitle": "Summary",
+    "totalEarned": "Total Earned",
+    "totalSpent": "Total Spent",
+    "totalTransactions": "Total Transactions"
+  },
+  "spinning": "SPINNING",
+  "login": {
+    "title": "Arkain Games",
+    "subtitle": "Spin, Scratch & Win!",
+    "mobileLabel": "Mobile Number",
+    "mobilePlaceholder": "Enter 10-digit number",
+    "sendOtp": "Send OTP",
+    "enterOtp": "Enter OTP",
+    "otpPlaceholder": "000000",
+    "otpDemo": "Demo: Use any 6 digits",
+    "verifyOtp": "Verify OTP",
+    "changeNumber": "Change Number"
+  }
+}

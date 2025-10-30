@@ -1,0 +1,73 @@
+{
+  "welcome": "आर्केन गेम्स",
+  "spin": "स्पिन करें और जीतें!",
+  "enterPhone": "अपना मोबाइल नंबर दर्ज करें",
+  "sendOtp": "ओटीपी भेजें",
+  "yourWallet": "आपका वॉलेट",
+  "totalPoints": "कुल पॉइंट्स",
+  "pointsEarned": "कमाए गए पॉइंट्स",
+  "pointsSpent": "खर्च किए गए पॉइंट्स",
+
+  "availableGames": "उपलब्ध गेम्स",
+  "scratchcard": "स्क्रैच कार्ड",
+  "scratchDesc": "कार्ड को स्क्रैच करें और अपना इनाम जानें!",
+  "spinWheel": "स्पिन द व्हील",
+  "spinDesc": "स्पिन करें और शानदार इनाम जीतें!",
+
+  "playNow": "अभी खेलें",
+  "viewHistory": "रिवार्ड्स इतिहास देखें",
+
+  "rewardsHistory": "इनाम इतिहास",
+  "earnedRewards": "कमाए गए इनाम",
+  "spentRewards": "खर्च किए गए इनाम",
+  "noEarnedRewards": "अभी तक कोई इनाम नहीं कमाया है। इनाम पाने के लिए खेलें!",
+  "noSpentRewards": "अभी तक कोई इनाम खर्च नहीं किया गया है।",
+  "summary": "सारांश",
+  "totalEarned": "कुल कमाया",
+  "totalSpent": "कुल खर्च",
+  "totalTransactions": "कुल लेन-देन",
+  "backToDashboard": "डैशबोर्ड पर वापस जाएं",
+
+  "header": {
+    "scratchcard": "🎫 स्क्रैच कार्ड",
+    "spinwheel": "🎡 स्पिन द व्हील",
+    "backToDashboard": "डैशबोर्ड पर वापस जाएं"
+  },
+  "scratchcards": {
+    "title": "स्क्रैच कार्ड",
+    "scratchMe": "मुझे स्क्रैच करें!",
+    "progress": "स्क्रैच प्रगति: {{progress}}%",
+    "howToPlayTitle": "कैसे खेलें:",
+    "howToPlayText": "अपने माउस का उपयोग करके कार्ड को स्क्रैच करें और इनाम जानें!"
+  },
+  "spinwheel": {
+    "title": "स्पिन द व्हील",
+    "spinButton": "व्हील घुमाएं",
+    "howToPlayTitle": "कैसे खेलें:",
+    "howToPlayText": "'व्हील घुमाएं' बटन पर क्लिक करें और पॉइंट्स जीतें!"
+  },
+  "rewards": {
+    "title": "रिवार्ड्स इतिहास",
+    "earnedTitle": "✓ अर्जित रिवार्ड्स",
+    "earnedEmpty": "अभी तक कोई रिवार्ड अर्जित नहीं किया है। खेलने के लिए गेम शुरू करें!",
+    "spentTitle": "✗ खर्च किए गए रिवार्ड्स",
+    "spentEmpty": "अभी तक कोई रिवार्ड खर्च नहीं किया गया है।",
+    "summaryTitle": "सारांश",
+    "totalEarned": "कुल अर्जित",
+    "totalSpent": "कुल खर्च",
+    "totalTransactions": "कुल लेन-देन"
+  },
+  "spinning": "घूम रहा",
+  "login": {
+    "title": "आर्केन गेम्स",
+    "subtitle": "घुमाएं, स्क्रैच करें और जीतें!",
+    "mobileLabel": "मोबाइल नंबर",
+    "mobilePlaceholder": "10 अंकों का नंबर दर्ज करें",
+    "sendOtp": "ओटीपी भेजें",
+    "enterOtp": "ओटीपी दर्ज करें",
+    "otpPlaceholder": "000000",
+    "otpDemo": "डेमो: कोई भी 6 अंक दर्ज करें",
+    "verifyOtp": "ओटीपी सत्यापित करें",
+    "changeNumber": "नंबर बदलें"
+  }
+}
